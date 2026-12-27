@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100">
+  <g fill="none" stroke="#151515" stroke-width="1.65">
+    <g id="pair">
+      <ellipse rx="48" ry="19"/>
+      <ellipse rx="19" ry="48"/>
+    </g>
+    <use href="#pair" transform="rotate(15)"/>
+    <use href="#pair" transform="rotate(30)"/>
+    <use href="#pair" transform="rotate(45)"/>
+    <use href="#pair" transform="rotate(60)"/>
+    <use href="#pair" transform="rotate(75)"/>
+  </g>
+</svg>
