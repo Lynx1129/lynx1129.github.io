@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" class="js-off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="../../orbit.svg" type="image/svg+xml">
+  <title>Motion sickness study and modeling | Lynx Yin</title>
+  <link rel="stylesheet" href="../site.css">
+  <script src="../site.js"></script>
+</head>
+<body id="top">
+<main class="article">
+  <div class="tools split">
+    <a class="back" data-page href="../../#motion-sickness"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M9 3 2 10l7 7M2 10h16"/></svg>Back to portfolio</a>
+    <button class="toggle" aria-label="Switch to dark mode" title="Switch to dark mode">
+<svg class="moon" aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M20.9 13a9 9 0 0 1-10-10A9.1 9.1 0 1 0 20.9 13Z"></path></svg>
+<svg class="sun" aria-hidden="true" width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"></path></svg>
+</button>
+  </div>
+
+  <article class="research">
+    <h1>Motion sickness study and modeling</h1>
+    <p class="context">Lynx Yin · University of Michigan · <span class="dates"><time>2023</time>–<time>2024</time></span></p>
+    <p class="lead">Passengers in our studies reported how sick they felt at regular intervals. Could a vehicle estimate their discomfort between reports? At Michigan’s Precision Systems Design Laboratory, we analyzed recordings from earlier PREACT studies to identify signals that could support real-time estimates of motion sickness severity.</p>
+    <figure class="study-figure "><video class="demo" controls playsinline preload="none" poster="../media/motion-sickness-full.webp" src="../media/motion-sickness-full.mp4" aria-label="The test van on Mcity’s closed track and our research team fitting the recording equipment."></video><figcaption>The test van on Mcity’s closed track and our research team fitting the recording equipment.</figcaption></figure>
+    <section class="story">
+      <div>
+        <h2>From seat experiments to passenger data</h2>
+        <p>The lab’s early PREACT studies tested two ways to signal a maneuver before it happened. One seat <a href="https://doi.org/10.1016/j.apergo.2024.104453" target="_blank" rel="noopener">tilted the passenger</a> and another used <a href="https://doi.org/10.7302/22387" target="_blank" rel="noopener">vibration cues</a>. By 2023, the lab had recorded passenger ratings, head motion, and physiological signals at Mcity. In the haptic seat study, passengers rated their symptoms every 90 seconds as the van followed a fixed course through turns and stops.</p>
+      </div>
+      <div class="study-pair"><figure class="study-figure diagram"><a href="../media/study-vehicle.webp" target="_blank" rel="noopener" aria-label="Open full image. Layout of the research van, passenger seat, and recording equipment."><img loading="lazy" src="../media/study-vehicle.webp" alt="Layout of the research van, passenger seat, and recording equipment."></a><figcaption>The instrumented van. Applied Ergonomics, Fig. 1.</figcaption></figure>
+        <figure class="study-figure diagram"><a href="../media/study-maze.webp" target="_blank" rel="noopener" aria-label="Open full image. Closed course at Mcity."><img loading="lazy" src="../media/study-maze.webp" alt="Map of the fixed route, starting point, and stop events at Mcity."></a><figcaption>The closed course at Mcity. SAE 2025-01-8104, Fig. 2.</figcaption></figure></div>
+    </section>
+    <section class="story illustrated" id="team">
+      <div>
+        <h2>Connecting each rating to a ride</h2>
+        <p>My primary focus was surface electromyography (sEMG), which measures muscle activity through electrodes on the skin. I trained random forest classifiers on 90-second windows of neck muscle activity, then tested how the estimates changed when I included up to eleven earlier windows.</p>
+        <p>I also worked with Daniel Sousa Schulman and Brad Kerr on processing physiological and inertial measurement unit (IMU) data, preparing model inputs, running the models, and evaluating their predictions. The two studies below approached the same question using different signals.</p>
+      </div>
+      <figure class="study-figure">
+        <a href="../media/motion-sickness-team.webp" target="_blank" rel="noopener" aria-label="Open larger photo of the research team by the mural">
+          <img loading="lazy" src="../media/motion-sickness-team.webp" width="1200" height="1600" alt="Six members of the motion sickness research team standing together in front of a colorful mural.">
+        </a>
+        <figcaption>Our research team at Michigan.</figcaption>
+      </figure>
+    </section>
+    <div class="study-pair ">
+      <figure class="study-figure diagram"><a href="../media/motion-sickness.jpg" target="_blank" rel="noopener" aria-label="Open full image. Wireless recording hardware and surface electrodes."><img loading="lazy" src="../media/motion-sickness.jpg" alt="Wireless recording hardware and surface electrodes."></a><figcaption>The sEMG sensor and adhesive electrodes.</figcaption></figure>
+      <figure class="study-figure diagram"><a href="../media/neck.jpg" target="_blank" rel="noopener" aria-label="Open full image. Surface electrodes on the side of the neck."><img loading="lazy" src="../media/neck.jpg" alt="Surface electrodes on the side of the neck."></a><figcaption>Neck electrode placement. Applied Ergonomics, Fig. 4.</figcaption></figure>
+    </div>
+    <section class="story">
+      <div>
+        <h2>Can physiological signals identify discomfort?</h2>
+        <p>Our <a href="https://doi.org/10.1016/j.apergo.2026.104739" target="_blank" rel="noopener">Applied Ergonomics</a> study used more than 1,500 minutes of in-vehicle recordings. We trained classifiers on neck muscle activity, skin conductance, and blood volume pulse. Detecting whether someone felt sick proved easier than distinguishing three levels of severity.</p>
+      </div>
+      <dl class="study-results"><div><dt>Accuracy for two classes, sick or not sick</dt><dd>81%</dd></div><div><dt>Accuracy for three levels, low, medium, or high</dt><dd>58%</dd></div></dl>
+    </section>
+    <div class="study-pair ">
+      <figure class="study-figure diagram"><a href="../media/study-features.webp" target="_blank" rel="noopener" aria-label="Open full image. Feature importance for neck muscle activity and skin conductance."><img loading="lazy" src="../media/study-features.webp" alt="Feature importance for neck muscle activity and skin conductance."></a><figcaption>Neck sEMG and skin conductance contributed the most information. Applied Ergonomics, Fig. 14.</figcaption></figure>
+      <figure class="study-figure diagram"><a href="../media/study-windows.webp" target="_blank" rel="noopener" aria-label="Open full image. Classification accuracy by the amount of past signal history included."><img loading="lazy" src="../media/study-windows.webp" alt="Classification accuracy by the amount of past signal history included."></a><figcaption>Model accuracy varied with the amount of signal history available. Applied Ergonomics, Fig. 13.</figcaption></figure>
+    </div>
+    <section class="story">
+      <div>
+        <h2>How early did the signals change?</h2>
+        <p>In the study data, physiological changes could precede a passenger’s report by up to 180 seconds. The timing varied, so this finding does not establish a three-minute warning for an individual passenger.</p>
+        <p>In my sEMG analysis, randomly splitting samples sometimes put adjacent windows from a single ride into both training and testing. Holding out entire rides lowered accuracy and gave a more realistic test of performance on a new trip.</p>
+      </div>
+    </section>
+    <section class="story">
+      <div>
+        <h2>Estimating a score from vehicle motion</h2>
+        <p>Our <a href="https://doi.org/10.4271/2025-01-8104" target="_blank" rel="noopener">SAE</a> paper explored whether a model could estimate discomfort without continuously recording the passenger’s physiology. We combined vehicle motion and cabin measurements with passenger characteristics, including susceptibility to motion sickness. The dataset contained 66 trials from 29 participants.</p>
+      </div>
+      <figure class="study-figure diagram"><a href="../media/study-inputs.webp" target="_blank" rel="noopener" aria-label="Open full image. Vehicle acceleration, angular velocity, speed, and cabin measurements feeding a prediction model."><img loading="lazy" src="../media/study-inputs.webp" alt="Vehicle acceleration, angular velocity, speed, and cabin measurements feeding a prediction model."></a><figcaption>Vehicle and cabin signals used to build the model inputs. SAE 2025-01-8104, Fig. 3.</figcaption></figure>
+    </section>
+    <section class="story">
+      <div>
+        <h2>Comparing two time-series models</h2>
+        <p>We compared a nonlinear autoregressive model with external inputs (NARX) and a long short-term memory network (LSTM). Their mean root-mean-square errors were 2.2 and 2.3 points on the 0–10 motion sickness scale, respectively. Lower values indicate closer agreement with the passenger’s reported score.</p>
+        <p>The example below shows why the error matters. Both models followed the early rise in discomfort but underestimated the passenger’s later ratings. These results came from recorded trips, with real-time estimation as the longer-term goal.</p>
+      </div>
+      <figure class="study-figure diagram"><a href="../media/sae-trial.png" target="_blank" rel="noopener" aria-label="Open full image. Reported scores in blue compared with NARX and LSTM estimates in orange over one trial."><img loading="lazy" src="../media/sae-trial.png" alt="Reported scores in blue compared with NARX and LSTM estimates in orange over one trial."></a><figcaption>The same ride evaluated with NARX (left) and LSTM (right). SAE 2025-01-8104, Fig. 5.</figcaption></figure>
+    </section>
+    <div class="references"><a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.apergo.2026.104739">Applied Ergonomics paper</a> <a target="_blank" rel="noopener" href="https://doi.org/10.4271/2025-01-8104">SAE paper</a> <a data-page href="mcity.html">Mcity prototype</a></div>
+  </article>
+  <nav class="turn" aria-label="Browse projects">
+    <a data-page href="mcity.html" class="previous"><span>Previous</span>PREACT Active Seat at Mcity</a>
+    <a data-page href="suction-cup.html" class="next"><span>Next</span>Fish-inspired suction cup</a>
+  </nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" class="js-off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="../../orbit.svg" type="image/svg+xml">
+  <title>Fish-inspired suction cup | Lynx Yin</title>
+  <link rel="stylesheet" href="../site.css">
+  <script src="../site.js"></script>
+</head>
+<body id="top">
+<main class="article">
+  <div class="tools split">
+    <a class="back" data-page href="../../#suction-cup"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M9 3 2 10l7 7M2 10h16"/></svg>Back to portfolio</a>
+    <button class="toggle" aria-label="Switch to dark mode" title="Switch to dark mode">
+<svg class="moon" aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M20.9 13a9 9 0 0 1-10-10A9.1 9.1 0 1 0 20.9 13Z"></path></svg>
+<svg class="sun" aria-hidden="true" width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"></path></svg>
+</button>
+  </div>
+
+  <article class="research">
+    <h1>Fish-inspired suction cup</h1>
+    <p class="context">Lynx Yin · University of Michigan · <span class="dates"><time>2024</time></span></p>
+    <p class="lead">A diver repairing a pipe may need both hands for tools and a way to stay in position. Inspired by how a lamprey grips a surface with its mouth, our team built Grip Guardian, a knee-mounted suction cup that releases on command.</p>
+    <figure class="study-figure course-film" id="grip-guardian">
+      <video class="demo" id="guardian-player" controls playsinline preload="metadata" poster="../media/grip-guardian.webp" src="../media/grip-guardian.mp4" aria-label="Grip Guardian, ROB 560 final presentation">
+        <a href="../media/grip-guardian.mp4">Watch Grip Guardian</a>
+      </video>
+      <figcaption>
+        <strong>Grip Guardian</strong> · ROB 560 final presentation
+        <div class="chapters" role="group" aria-label="Jump to a scene in Grip Guardian">
+          <button type="button" aria-controls="guardian-player" data-start="95"><time datetime="PT1M35S">1:35</time> Design and build</button>
+          <button type="button" aria-controls="guardian-player" data-start="228"><time datetime="PT3M48S">3:48</time> Pull tests</button>
+          <button type="button" aria-controls="guardian-player" data-start="251"><time datetime="PT4M11S">4:11</time> Underwater tests</button>
+          <button type="button" aria-controls="guardian-player" data-start="294"><time datetime="PT4M54S">4:54</time> Wearable trial</button>
+        </div>
+      </figcaption>
+    </figure>
+    <section class="story">
+      <h2>Testing the wearable prototype</h2>
+      <p>We mounted the soft cup on a knee pad and connected it to two syringes. One created suction. The other lifted the rim of the cup so the wearer could release it without pulling against the seal.</p>
+      <p>In underwater pull tests, we measured a peak force of 5.8 N on aluminum and 5.4 N on wood, pulling perpendicular to each surface. We then tested the complete assembly by having a teammate wear it in the tank and attach the cup to the wall.</p>
+      <div class="study-pair">
+        <figure class="study-figure">
+          <a href="../media/cup-knee-mount.webp" target="_blank" rel="noopener" aria-label="Open full image. A team member wears the knee pad with the cup in front and syringes strapped above it."><img loading="lazy" src="../media/cup-knee-mount.webp" alt="A team member wears the knee pad with the cup in front and syringes strapped above it."></a>
+          <figcaption>The knee mount holds the cup and both syringe controls.</figcaption>
+        </figure>
+        <figure class="study-figure">
+          <a href="../media/cup-tank.webp" target="_blank" rel="noopener" aria-label="Open full image. The suction cup pressed against the inside of the transparent tank wall, seen from outside."><img loading="lazy" src="../media/cup-tank.webp" alt="The suction cup pressed against the inside of the transparent tank wall, seen from outside."></a>
+          <figcaption>The cup sealed against the tank wall underwater.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="story illustrated">
+      <div>
+        <h2>From course project to RoboSoft</h2>
+        <p>I led the design project in ROB 560, Bio-Inspired Robotic Design, and edited our team’s final film. Professor Talia Y. Moore invited us to develop the work into a paper.</p>
+        <p>With Professors Moore and Cameron A. Aubin, we studied how the shape of the rim affected the effort needed to release the cup under load.</p>
+      </div>
+      <figure class="study-figure lab-parts"><a href="../media/cup-fabrication.webp" target="_blank" rel="noopener" aria-label="Open full image. Molds, cast silicone parts, and different rim designs on a work surface."><img loading="lazy" src="../media/cup-fabrication.webp" alt="Molds, cast silicone parts, and different rim designs on a work surface."></a><figcaption>Prototype parts from the course project.</figcaption></figure>
+    </section>
+    <section class="story">
+      <div>
+        <h2>A second chamber for release</h2>
+        <p>A conventional powered cup releases an object by pumping air back into its main cavity. We added a separate, sealed chamber in the soft ring around that cavity. Pressing the second syringe raises the pressure in that chamber, deforming the ring and lifting one edge. Once air reaches the main cavity, the seal breaks and the cup comes free.</p>
+      </div>
+      <figure class="study-figure diagram"><a href="../media/cup-release.webp" target="_blank" rel="noopener" aria-label="Open full image. Cross section and demonstration of a cup with independent suction and release chambers."><img loading="lazy" src="../media/cup-release.webp" alt="Cross section and demonstration of a cup with independent suction and release chambers."></a><figcaption>The two chambers and the release sequence. IEEE RoboSoft 2025, Fig. 1.</figcaption></figure>
+    </section>
+    <section class="story">
+      <div>
+        <h2>Testing the release mechanism</h2>
+        <p>We compared 17 prototypes, varying the chamber position, membrane thickness, and geometry. For each design, we measured how far the syringe plunger had to move before the cup detached under a hanging load. Placing the chamber close to the inner seal worked best. With the selected design, a 5 mL push on the release syringe was enough to break the seal across the tested range.</p>
+      </div>
+      <div class="study-pair">
+        <figure class="study-figure">
+          <video class="demo" controls playsinline preload="none" poster="../media/suction-cup-poster.jpg" src="../media/suction-cup-demo.mp4" aria-label="A bench test of the soft cup and syringe on a flat surface."></video>
+          <figcaption>Establishing suction with the main syringe.</figcaption>
+        </figure>
+        <figure class="study-figure">
+          <video class="demo" controls playsinline preload="none" poster="../media/cup-chambers.webp" src="../media/cup-chambers.mp4" aria-label="Using separate syringes to actuate the two chambers during a bench test."></video>
+          <figcaption>Lifting the rim with the second syringe to release the cup.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="story illustrated">
+      <div>
+        <h2>Collecting air over repeated cycles</h2>
+        <p>Conventional release pushed the air back out of the main syringe on each cycle. Using the second chamber instead let air accumulate in the main syringe. Its reading reached 100 mL after ten cycles. The collected air could then be compressed to drive another soft actuator.</p>
+      </div>
+      <figure class="study-figure diagram"><a href="../media/cup-fluid.png" target="_blank" rel="noopener" aria-label="Open full image. The primary syringe retained fluid with the release chamber and returned to zero with conventional release."><img loading="lazy" src="../media/cup-fluid.png" alt="The primary syringe retained fluid with the release chamber and returned to zero with conventional release."></a><figcaption>Fluid collected over ten attachment and release cycles. IEEE RoboSoft 2025, Fig. 5.</figcaption></figure>
+    </section>
+    <div class="references"><a target="_blank" rel="noopener" href="https://doi.org/10.1109/RoboSoft63089.2025.11020908">RoboSoft paper</a></div>
+    <details class="film-credits">
+      <summary>Grip Guardian footage credits</summary>
+      <ul>
+        <li>Fluctus · <a href="https://www.youtube.com/watch?v=l1knCR6xAzo&amp;t=17s">Inside the Extreme Life of Divers Repairing Billion $ Underwater Cables</a></li>
+        <li>Interesting Engineering · <a href="https://www.youtube.com/watch?v=qLcMkAzky24&amp;t=244s">The Most Dangerous Job EVER: Underwater Welding</a></li>
+        <li>ThatAnimalGuy · <a href="https://www.youtube.com/watch?v=fL7pwxcK_Xw">What are lampreys?</a></li>
+        <li>Animalogic · <a href="https://www.youtube.com/watch?v=IuCcXto1vPk&amp;t=32s">Lamprey: How This Vampire Took Over North America</a></li>
+        <li>Nat Geo WILD · <a href="https://www.youtube.com/watch?v=AzZao6SVMyc&amp;t=1s">Paddlefish Parasites | Wild Mississippi</a></li>
+        <li>Dezeen · <a href="https://www.youtube.com/watch?v=CkZszsl2aIU">Amphibious Velox robot uses undulating fins to swim and crawl</a></li>
+        <li>Ocean Robotics Planet · <a href="https://www.youtube.com/watch?v=PLgUluDUaHo">World’s first wireless portable underwater drone</a></li>
+      </ul>
+    </details>
+  </article>
+  <nav class="turn" aria-label="Browse projects">
+    <a data-page href="motion-sickness.html" class="previous"><span>Previous</span>Motion sickness study and modeling</a>
+    <a data-page href="roma-bmr.html" class="next"><span>Next</span>Wheel-legged rover (ROMA BMR)</a>
+  </nav>
+</main>
+</body>
+</html>

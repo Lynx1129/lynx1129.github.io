@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" class="js-off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="../../orbit.svg" type="image/svg+xml">
+  <title>Omnidirectional robot (ROMA ASOC) | Lynx Yin</title>
+  <link rel="stylesheet" href="../site.css">
+  <script src="../site.js"></script>
+</head>
+<body id="top">
+<main class="article">
+  <div class="tools split">
+    <a class="back" data-page href="../../#roma-asoc"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M9 3 2 10l7 7M2 10h16"/></svg>Back to portfolio</a>
+    <button class="toggle" aria-label="Switch to dark mode" title="Switch to dark mode">
+<svg class="moon" aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M20.9 13a9 9 0 0 1-10-10A9.1 9.1 0 1 0 20.9 13Z"></path></svg>
+<svg class="sun" aria-hidden="true" width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"></path></svg>
+</button>
+  </div>
+
+  <article class="research">
+    <h1>Omnidirectional robot (ROMA ASOC)</h1>
+    <p class="context">Lynx Yin · SUSTech · <span class="dates"><time>2020</time>–<time>2022</time></span></p>
+    <p class="lead">Omnidirectional robots can move in any direction, but uneven ground can lift a wheel and disrupt steering. SUSTech’s ROMA Lab developed ASOC to combine the maneuverability of an indoor robot with the traction of conventional tires outdoors. We tested the prototype on steps, gravel, and grass.</p>
+    <figure class="study-figure "><video class="demo" controls playsinline preload="none" poster="../media/roma-asoc-poster.jpg" src="../media/roma-asoc-demo.mp4" aria-label="A one-sided stair test. The left and right wheels follow different elevations while the suspension steadies the body."></video><figcaption>A one-sided stair test. The left and right wheels follow different elevations while the suspension steadies the body.</figcaption></figure>
+    <section class="story illustrated">
+      <div>
+        <h2>How the robot moves sideways</h2>
+        <p>Each corner carries an active split offset caster (ASOC). Two independently driven tires sit side by side, offset from the module’s steering axis. Changing their relative speeds steers the module. Coordinating all four modules lets the chassis move sideways, drive forward, or rotate in place.</p>
+        <p>Each module can turn through multiple revolutions. We routed power and signals through rotating electrical contacts called slip rings, so the wiring would not wind around the joint.</p>
+      </div>
+      <figure class="study-figure diagram"><a href="../media/asoc-caster.webp" target="_blank" rel="noopener" aria-label="Open full image. A pair of conventional tires offset from a vertical steering axis."><img loading="lazy" src="../media/asoc-caster.webp" alt="A pair of conventional tires offset from a vertical steering axis."></a><figcaption>Geometry of one split caster, with two independently driven tires.</figcaption></figure>
+    </section>
+    <div class="study-pair ">
+      <figure class="study-figure "><a href="../media/asoc-lab.webp" target="_blank" rel="noopener" aria-label="Open full image. Siyuan Yin with the assembled prototype in the ROMA lab."><img loading="lazy" src="../media/asoc-lab.webp" alt="Siyuan Yin with the assembled prototype in the ROMA lab."></a><figcaption>Working with the assembled robot at SUSTech.</figcaption></figure>
+      <figure class="study-figure "><a href="../media/asoc-chassis.webp" target="_blank" rel="noopener" aria-label="Open full image. Close view of the suspension linkages between the central body and paired wheels."><img loading="lazy" src="../media/asoc-chassis.webp" alt="Close view of the suspension linkages between the central body and paired wheels."></a><figcaption>The suspension connecting the wheel modules to the chassis.</figcaption></figure>
+    </div>
+    <section class="story">
+      <div>
+        <h2>Keeping four modules in contact</h2>
+        <p>If one wheel module rises onto a step, a rigid chassis can unload the opposite corner. The wheels at that corner lose traction and can no longer steer the robot reliably. An inertial measurement unit measured body roll and pitch, and the suspension controller adjusted the module heights in response.</p>
+        <p>From 2020 to 2022, I contributed to the mechanical design, programmed the rotary suspension actuators, and helped run the hardware tests. One question we could test directly was how much the body would tilt when only one side climbed a step.</p>
+      </div>
+    </section>
+    <section class="story">
+      <div>
+        <h2>A controlled comparison on steps</h2>
+        <p>We drove at 0.25 m/s with two modules on a stepped track and two on flat ground. We repeated the run with passive and active suspension. The tallest step was 14 cm high, nearly three quarters of the 19 cm wheel diameter.</p>
+      </div>
+      <div class="study-pair ">
+      <figure class="study-figure diagram"><a href="../media/asoc-steps.png" target="_blank" rel="noopener" aria-label="Open full image. Side and rear photographs comparing the active and passive suspension at three step heights."><img loading="lazy" src="../media/asoc-steps.png" alt="Side and rear photographs comparing the active and passive suspension at three step heights."></a><figcaption>One-sided step sequence. IEEE CASE 2022, Fig. 11.</figcaption></figure>
+      <figure class="study-figure diagram"><a href="../media/asoc-roll.png" target="_blank" rel="noopener" aria-label="Open full image. Measured roll and pitch during passive and actively controlled runs."><img loading="lazy" src="../media/asoc-roll.png" alt="Measured roll and pitch during passive and actively controlled runs."></a><figcaption>Solid lines show the active run. Dashed lines show the passive run. IEEE CASE 2022, Fig. 12.</figcaption></figure>
+    </div>
+    </section>
+    <section class="story">
+      <div>
+        <h2>How much the body tilted</h2>
+        <p>With passive suspension, roll reached about 20° on the tallest step. With active control, the body stayed closer to level through the same sequence. The measurements above show the response over time, including the short disturbances as each wheel reached a new height.</p>
+      </div>
+    </section>
+    <section class="story">
+      <div>
+        <h2>Driving beyond the step test</h2>
+        <p>The parking garage gave us room to observe changes of direction on a smooth floor. Outdoors, the contact surface varied across the track and grass. In the outdoor experiments reported in our paper, we measured the robot’s path using satellite positioning and inertial sensing.</p>
+      </div>
+    </section>
+    <div class="study-pair ">
+      <figure class="study-figure "><video class="demo" controls playsinline preload="none" poster="../media/asoc-garage.webp" src="../media/asoc-garage.mp4" aria-label="Maneuvering in the underground parking garage."></video><figcaption>Maneuvering in the underground parking garage.</figcaption></figure>
+      <figure class="study-figure "><video class="demo" controls playsinline preload="none" poster="../media/asoc-outdoor.webp" src="../media/asoc-outdoor.mp4" aria-label="Outdoor driving test on the field."></video><figcaption>Outdoor driving test on the field.</figcaption></figure>
+    </div>
+    <section class="story illustrated">
+      <div>
+        <h2>Coordinating the wheel modules</h2>
+        <p>The prototype combined multidirectional driving with active suspension on uneven surfaces. The wired control system also kept measured communication delay below 4 ms, helping the four modules respond together during turns. We presented the design and physical experiments at IEEE CASE 2022.</p>
+      </div>
+      <figure class="study-figure "><a href="../media/asoc-field.webp" target="_blank" rel="noopener" aria-label="Open full image. Front view of the ASOC robot with its outdoor instrumentation."><img loading="lazy" src="../media/asoc-field.webp" alt="Front view of the ASOC robot with its outdoor instrumentation."></a><figcaption>Outdoor test configuration at SUSTech.</figcaption></figure>
+    </section>
+    <section class="story" id="team" aria-labelledby="team-title">
+      <h2 id="team-title">The ASOC team</h2>
+      <div class="team-photos team-trio">
+        <a href="../media/asoc-team.webp" target="_blank" rel="noopener" aria-label="Open larger photo. Five members of the ASOC team at SUSTech’s Department of Mechanical and Energy Engineering.">
+          <img loading="lazy" src="../media/asoc-team.webp" width="1600" height="1200" alt="Five members of the ASOC team at SUSTech’s Department of Mechanical and Energy Engineering.">
+        </a>
+        <a href="../media/asoc-team-electronics.webp" target="_blank" rel="noopener" aria-label="Open larger photo. An ASOC teammate on the lab floor with a laptop and the robot’s electronics.">
+          <img loading="lazy" src="../media/asoc-team-electronics.webp" width="800" height="600" alt="An ASOC teammate on the lab floor with a laptop and the robot’s electronics.">
+        </a>
+        <a href="../media/asoc-team-assembly.webp" target="_blank" rel="noopener" aria-label="Open larger photo. Team members working together on the ASOC robot in the lab.">
+          <img loading="lazy" src="../media/asoc-team-assembly.webp" width="1200" height="1200" alt="Team members working together on the ASOC robot in the lab.">
+        </a>
+      </div>
+    </section>
+    <div class="references"><a target="_blank" rel="noopener" href="https://doi.org/10.1109/CASE49997.2022.9926462">IEEE CASE paper</a> <a data-page href="roma-bmr.html">Rover simulation</a></div>
+  </article>
+  <nav class="turn" aria-label="Browse projects">
+    <a data-page href="roma-bmr.html" class="previous"><span>Previous</span>Wheel-legged rover (ROMA BMR)</a>
+    <a data-page href="centaur.html" class="next"><span>Next</span>Wearable centaur robot</a>
+  </nav>
+</main>
+</body>
+</html>

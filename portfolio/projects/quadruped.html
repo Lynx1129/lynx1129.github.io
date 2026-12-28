@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="js-off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="../../orbit.svg" type="image/svg+xml">
+  <title>Wheel-legged quadruped | Lynx Yin</title>
+  <link rel="stylesheet" href="../site.css">
+  <script src="../site.js"></script>
+</head>
+<body id="top">
+<main class="article">
+  <div class="tools split">
+    <a class="back" data-page href="../../#quadruped"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M9 3 2 10l7 7M2 10h16"/></svg>Back to portfolio</a>
+    <button class="toggle" aria-label="Switch to dark mode" title="Switch to dark mode">
+<svg class="moon" aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M20.9 13a9 9 0 0 1-10-10A9.1 9.1 0 1 0 20.9 13Z"></path></svg>
+<svg class="sun" aria-hidden="true" width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"></path></svg>
+</button>
+  </div>
+  <article>
+    <h1>Wheel-legged quadruped</h1>
+    <p class="context">Lynx Yin · SUSTech · <span class="dates"><time>2022</time></span></p>
+    <p class="lead">Wheels are efficient on flat ground, but a small ledge can stop a wheel that cannot lift. Our Walking Robots team modeled a quadruped in Webots with a powered wheel on each leg. We tested walking, rolling, and combinations of the two. On the roughest section, letting all four legs step while the wheels turned gave the robot the best footing.</p>
+    <figure>
+      <video class="demo" controls playsinline preload="none" poster="../media/quadruped-full.webp" src="../media/quadruped-full.mp4" aria-label="A side view of the quadruped stepping and rolling across a flat surface in Webots."></video>
+      <figcaption>The quadruped steps and rolls at the same time in Webots.</figcaption>
+    </figure>
+    <section class="story illustrated">
+      <div>
+        <h2>Combining walking and rolling</h2>
+        <p>I helped build the 16-degree-of-freedom model and studied how to coordinate the walking gait with wheel motion. Each leg could position its wheel independently.</p>
+        <p>We planned a curved path for each foot and used inverse kinematics to calculate the required joint angles. The wheels drove the robot forward while the legs lifted and reached for the next foothold.</p>
+      </div>
+      <figure>
+        <img class="installation" loading="lazy" src="../media/quadruped-model.png" alt="The Webots model with a yellow wheel at the end of each of its four articulated legs.">
+        <figcaption>Each leg positions a wheel and controls its clearance above the ground.</figcaption>
+      </figure>
+    </section>
+    <section class="story illustrated">
+      <div>
+        <h2>When two active legs were enough</h2>
+        <p>We also tried a simpler arrangement. The rear legs propelled the robot while the front wheels rolled freely on a spring-and-damper suspension.</p>
+        <p>That arrangement worked on gentle slopes. On the six-meter rough course, the passive front wheels sometimes caught on steep bumps. Letting the front legs lift those wheels helped the robot clear the same obstacles.</p>
+      </div>
+      <figure>
+        <img class="installation" loading="lazy" src="../media/quadruped-terrain.jpg" width="582" height="361" alt="The robot crossing a series of small ridges on the simulated test course.">
+        <figcaption>The uneven test surface we used to compare gaits.</figcaption>
+      </figure>
+    </section>
+    <footer class="context">Walking Robots · SUSTech</footer>
+  </article>
+  <nav class="turn" aria-label="Browse projects">
+    <a data-page href="me542.html" class="previous"><span>Previous</span>ME 542 · Vehicle dynamics and automation</a>
+    <a data-page href="ros-mobile.html" class="next"><span>Next</span>Mobile manipulation with ROS</a>
+  </nav>
+</main>
+</body>
+</html>

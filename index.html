@@ -1,71 +1,625 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="js-off">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lynx Yin — Robotics Engineer</title>
-  <meta name="description" content="Lynx Yin, robotics engineer and CTO at Motion Sync. I work on mechanical design and control software.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="I’m Lynx Yin, a robotics engineer. I co-founded Motion Sync and lead its engineering team as CTO. Explore my projects, research, publications, and patents.">
   <link rel="icon" href="orbit.svg" type="image/svg+xml">
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100svh;
-      display: grid;
-      place-items: center;
-      background: #fff;
-      color: #151515;
-      font: 1rem/1.6 Arial, Helvetica, sans-serif;
-    }
-
-    main {
-      width: min(33rem, 86%);
-      padding: 3rem 0;
-    }
-
-    img {
-      display: block;
-      width: clamp(3.75rem, 10vw, 5rem);
-      height: auto;
-    }
-
-    h1 {
-      margin: 0.4em 0 0.27em -0.035em;
-      font: normal clamp(3.65rem, 10vw, 5.25rem)/1.04 Georgia, "Times New Roman", serif;
-      letter-spacing: -0.055em;
-    }
-
-    p {
-      margin: 0 0 1.5em;
-      font-size: clamp(1.125rem, 2.5vw, 1.25rem);
-      color: #383838;
-      text-wrap: balance;
-    }
-
-    a {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.42em;
-      padding: 0.35em 0;
-      border-bottom: 1px solid #999;
-      color: inherit;
-      text-decoration: none;
-    }
-
-    a:hover { border-color: currentColor; }
-    a:focus-visible { outline: 2px solid; outline-offset: 5px; }
-  </style>
+  <title>Lynx Yin — Robotics Engineer</title>
+  <link rel="stylesheet" href="portfolio/site.css">
+  <script src="portfolio/site.js"></script>
 </head>
-<body>
+<body id="top">
+<div class="home">
+  <aside class="profile" aria-label="Profile and contact information">
+    <img class="portrait" src="portfolio/media/lynx-yin.jpg" width="760" height="760" alt="Lynx Yin">
+    <div class="identity">
+      <h1><a href="#top">Lynx Yin</a></h1>
+      <p class="role">Robotics Engineer<br>Co-founder &amp; CTO at <a href="https://www.msync.ai/" target="_blank" rel="noopener">Motion Sync</a></p>
+    </div>
+    <div class="contacts" aria-label="Contact links">
+<a class="link" href="mailto:yinsy@umich.edu"><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.2" y="4.6" width="19.6" height="14.8" rx="1.6"></rect><path d="m3 6 9 7 9-7"></path></svg>yinsy@umich.edu</a>
+<a class="link" href="https://www.linkedin.com/in/lynx-yin-923455254/" target="_blank" rel="noopener"><svg aria-hidden="true" viewbox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3.8 1.5h16.4a2.3 2.3 0 0 1 2.3 2.3v16.4a2.3 2.3 0 0 1-2.3 2.3H3.8a2.3 2.3 0 0 1-2.3-2.3V3.8a2.3 2.3 0 0 1 2.3-2.3ZM5 9.4h3v9.7H5zm1.5-4.8a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5Zm3.5 4.8v9.7h3v-4.9c0-1.5.45-2.45 1.86-2.45 1.39 0 1.5 1.16 1.5 2.53v4.82h3v-5.3c0-2.6-.58-4.65-3.63-4.65-1.44 0-2.43.8-2.88 1.56V9.4Z"></path></svg>LinkedIn</a>
+<a class="link" href="https://scholar.google.com/citations?user=zUeSLJgAAAAJ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2 0 9l12 7 10-5.83V17h2V9L12 2Z"/><path d="M5 14.1V19c4.3 3 9.7 3 14 0v-4.9l-7 4.08L5 14.1Z"/></svg>Google Scholar</a>
+<a class="link" href="https://www.youtube.com/@LynxYin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path fill-rule="evenodd" d="M23.5 6.3a3.1 3.1 0 0 0-2.2-2.2C19.4 3.6 12 3.6 12 3.6s-7.4 0-9.3.5A3.1 3.1 0 0 0 .5 6.3 32.6 32.6 0 0 0 0 12a32.6 32.6 0 0 0 .5 5.7 3.1 3.1 0 0 0 2.2 2.2c1.9.5 9.3.5 9.3.5s7.4 0 9.3-.5a3.1 3.1 0 0 0 2.2-2.2A32.6 32.6 0 0 0 24 12a32.6 32.6 0 0 0-.5-5.7ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>YouTube</a>
+</div>
+    <nav class="side-nav" aria-label="On this page">
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#industry">Industry<span> experience</span></a>
+      <a href="#research"><span>Academic </span>research</a>
+      <a href="#courses">Course<span> project</span>s</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#publications">Publications</a>
+      <a href="#patents">Patents</a>
+    </nav>
+  </aside>
   <main>
-    <img src="orbit.svg" width="80" height="80" alt="">
-    <h1>Lynx Yin</h1>
-    <p>I’m a robotics engineer and CTO at Motion Sync. I design mechanisms and write control software. I helped build a passenger seat that tilts just before a car turns or brakes, giving riders an early cue.</p>
-    <a href="https://github.com/Lynx1129">GitHub
-      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
-        <path d="M3 13 13 3M3 3h10v10"/>
-      </svg>
-    </a>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="split"><h2 id="about-title">About</h2><button class="toggle" aria-label="Switch to dark mode" title="Switch to dark mode">
+<svg class="moon" aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M20.9 13a9 9 0 0 1-10-10A9.1 9.1 0 1 0 20.9 13Z"></path></svg>
+<svg class="sun" aria-hidden="true" width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"></path></svg>
+</button></div>
+      <p>I’m Lynx Yin (Siyuan Yin, <span lang="zh-Hans">尹思源</span>), co-founder and CTO of <a href="https://www.msync.ai/" target="_blank" rel="noopener">Motion Sync</a>, a University of Michigan spinout. We develop technology to make car rides more comfortable and help prevent motion sickness. My interests include mobile robotics, human-machine interaction, and intelligent mobility.</p>
+      <p>I earned my bachelor’s degree in Robotics Engineering at Southern University of Science and Technology (SUSTech), where I worked on mobile robots in <a href="https://www.sustech.edu.cn/en/faculties/jiazhenzhong.html" target="_blank" rel="noopener">Professor Zhenzhong Jia</a>’s ROMA Lab. At the University of Michigan, I focused on robotics and mechatronics during my master’s in Mechanical Engineering. I joined the <a href="https://psdl.engin.umich.edu/" target="_blank" rel="noopener">Precision Systems Design Laboratory (PSDL)</a>, where <a href="https://me.engin.umich.edu/people/faculty/shorya-awtar/" target="_blank" rel="noopener">Professor Shorya Awtar</a> advised my research. <a href="https://robotics.umich.edu/people/faculty/talia-moore/" target="_blank" rel="noopener">Professor Talia Y. Moore</a> also co-advised my work in soft robotics.</p>
+      <p>In robotics, we often think about autonomy in terms of what machines can do on their own. I’m equally interested in the autonomy they can give people. My ambition is to build intelligent systems that expand human capabilities, improve quality of life, and give people greater freedom in how they live and work.</p>
+      <p>After graduation, we founded Motion Sync to bring our research at Michigan into the real world and reshape the daily commute. Through PREACT, I want to help redefine intelligent mobility. I believe the next generation of vehicles should anticipate how the road ahead will affect passengers and act before discomfort sets in.</p>
+    </section>
+    <section id="news" class="group news" aria-labelledby="news-title" aria-roledescription="carousel">
+      <div class="split">
+        <h2 id="news-title">News</h2>
+        <div class="news-controls">
+          <button type="button" aria-controls="news-list" aria-label="Newer updates" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <button type="button" aria-controls="news-list" aria-label="Older updates"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <ul id="news-list" aria-label="Recent events">
+        <li id="news-vehicle-tech-week">
+          <a class="news-card" draggable="false" href="https://www.msync.ai/post/smarter-seats-better-trips-motion-sync-at-vehicle-tech-week-2026" target="_blank" rel="noopener">
+            <div class="news-photo">
+              <img src="portfolio/media/news/vehicle-tech-week.webp" width="800" height="600" alt="Our team at the PREACT booth in Novi, Michigan" draggable="false">
+            </div>
+            <time datetime="2026-10-27">Oct 27–29, 2026</time>
+            <h3>Motion Sync at Vehicle Tech Week North America</h3>
+          </a>
+        </li>
+        <li id="news-power-hour">
+          <a class="news-card" draggable="false" href="https://www.msync.ai/post/smarter-seats-better-trips-motion-sync-at-vehicle-tech-week-2026" target="_blank" rel="noopener">
+            <div class="news-photo">
+              <img src="portfolio/media/news/power-hour.webp" width="800" height="600" alt="The Startup Power Hour panel on stage at Vehicle Tech Week" draggable="false">
+            </div>
+            <time datetime="2026-10-28">Oct 28, 2026</time>
+            <h3>Invited panelist at Startup Power Hour</h3>
+          </a>
+        </li>
+        <li id="news-disrupt">
+          <a class="news-card" draggable="false" data-page href="portfolio/news/disrupt.html">
+            <div class="news-photo">
+              <img src="portfolio/media/news/disrupt.webp" width="800" height="600" alt="Presenting the PREACT Pillow on the Disrupt stage" draggable="false">
+              <span class="runtime"><svg width="10" height="11" viewBox="0 0 10 11" fill="currentColor" aria-hidden="true"><path d="M1 0l9 5.5L1 11Z"/></svg>3:26</span>
+            </div>
+            <time datetime="2026-10-13">Oct 13, 2026</time>
+            <h3>Pitching PREACT at TechCrunch Disrupt</h3>
+          </a>
+        </li>
+        <li id="news-tech-trek-2026">
+          <a class="news-card" draggable="false" href="https://www.msync.ai/post/motion-sync-brings-the-future-of-passenger-comfort-to-tech-trek-2026" target="_blank" rel="noopener">
+            <div class="news-photo">
+              <img src="portfolio/media/news/tech-trek-2026.webp" width="800" height="600" alt="The Motion Sync team behind the PREACT demo table on Liberty Street" draggable="false">
+            </div>
+            <time datetime="2026-10-02">Oct 2, 2026</time>
+            <h3>Ann Arbor Tech Trek 2026</h3>
+          </a>
+        </li>
+        <li id="news-invest360">
+          <a class="news-card" draggable="false" data-page href="portfolio/news/invest360.html">
+            <div class="news-photo">
+              <img src="portfolio/media/news/invest360.webp" width="800" height="600" alt="Presenting Motion Sync at the Invest360 lectern" draggable="false">
+              <span class="runtime"><svg width="10" height="11" viewBox="0 0 10 11" fill="currentColor" aria-hidden="true"><path d="M1 0l9 5.5L1 11Z"/></svg>14:47</span>
+            </div>
+            <time datetime="2026-09-23">Sep 23, 2026</time>
+            <h3>Invest360 pitch competition final</h3>
+          </a>
+        </li>
+        <li id="news-mic">
+          <a class="news-card" draggable="false" href="https://www.msync.ai/post/motion-sync-wins-first-place-at-the-2026-michigan-inventors-summit-pitch-competition" target="_blank" rel="noopener">
+            <div class="news-photo">
+              <img src="portfolio/media/news/mic.webp" width="800" height="600" alt="Our three-person group with the first-place award at the Michigan Inventors Summit" draggable="false">
+            </div>
+            <time datetime="2026-07-09">Jul 9, 2026</time>
+            <h3>First place at the MIC pitch final</h3>
+          </a>
+        </li>
+        <li id="news-autotech">
+          <a class="news-card" draggable="false" href="https://www.msync.ai/post/motion-sync-joins-autotech-council-meeting-at-hyundai-america-technical-center" target="_blank" rel="noopener">
+            <div class="news-photo">
+              <img src="portfolio/media/news/autotech.webp" width="800" height="600" alt="Talking with visitors at the Motion Sync display at Hyundai" draggable="false">
+            </div>
+            <time datetime="2026-04">Apr 2026</time>
+            <h3>Autotech Council at Hyundai America Technical Center</h3>
+          </a>
+        </li>
+        <li id="news-tech-trek-2025">
+          <a class="news-card" draggable="false" href="https://www.msync.ai/post/tech-trek-2025-recap-a-day-of-innovation-energy-and-connection" target="_blank" rel="noopener">
+            <div class="news-photo">
+              <img src="portfolio/media/news/tech-trek-2025.webp" width="800" height="600" alt="Five members of our team with PREACT Pillows in front of the Motion Sync booth" draggable="false">
+            </div>
+            <time datetime="2025-10-03">Oct 3, 2025</time>
+            <h3>Ann Arbor Tech Trek 2025</h3>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <section id="industry" class="group" aria-labelledby="industry-title">
+      <h2 id="industry-title">Industry experience</h2>
+    <section class="institution" id="motion-sync" aria-labelledby="motion-sync-title">
+      <div class="split">
+        <h3 id="motion-sync-title">Motion Sync</h3>
+        <span class="dates"><time datetime="2025-04">April 2025</time> – Present</span>
+      </div>
+      <p class="meta">Co-founder since 2025 · CTO since 2026<span class="location">Ann Arbor, MI</span></p>
+      <p class="overview">As co-founder and CTO, I lead engineering at Motion Sync. <span id="motion-sync-overview">My team develops and tests PREACT to improve ride comfort and reduce motion sickness.</span></p>
+      <article class="project" id="sienna" aria-labelledby="title-sienna">
+        <div class="seat-cover">
+          <a class="thumb" data-page href="portfolio/projects/sienna.html" tabindex="-1" aria-hidden="true">
+            <picture class="picture seat">
+              <source media="(prefers-reduced-motion: reduce)" srcset="portfolio/media/sienna-still.webp" data-dark="portfolio/media/sienna-still-dark.webp">
+              <source type="image/webp" srcset="portfolio/media/sienna-roll.webp" data-dark="portfolio/media/sienna-roll-dark.webp">
+              <img src="portfolio/media/sienna-roll.gif" width="360" height="360" alt="Front view of the seat tilting from side to side">
+            </picture>
+          </a>
+          <button type="button" class="motion-toggle" aria-label="Stop seat animation" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-sienna" data-short="Active Seat · Toyota Sienna"><a data-page href="portfolio/projects/sienna.html">PREACT Active Seat for the Toyota Sienna</a></h4>
+            <span class="dates"><time>2025</time>–<time>2026</time></span>
+          </div>
+          <p>In collaboration with Toyota, we developed a seat that tilts before turns and braking to improve passenger comfort. In our public-road study, motion sickness ratings rose more slowly on average with the tilt enabled.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/sienna.html" aria-label="Project details for PREACT Active Seat for the Toyota Sienna">Project details</a>
+            <a target="_blank" rel="noopener" href="https://www.msync.ai/technology">PREACT technology</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="promaster" aria-labelledby="title-promaster">
+        <a class="thumb" data-page href="portfolio/projects/promaster.html" tabindex="-1" aria-hidden="true"><span class="picture ram"><img src="portfolio/media/promaster-cover.webp" width="1200" height="900" alt="The red RAM ProMaster Lab on Wheels parked outside a University of Michigan building"></span></a>
+        <div>
+          <div class="split">
+            <h4 id="title-promaster" data-short="Active Seat · ProMaster"><a data-page href="portfolio/projects/promaster.html">PREACT Active Seat for the RAM ProMaster</a></h4>
+            <span class="dates"><time>2026</time>–Present</span>
+          </div>
+          <p>The ProMaster seat combines tilt and directional vibration to help passengers anticipate turns and braking. I led the team that adapted the seat for the van. I also wrote the actuator controller.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/promaster.html" aria-label="Project details for PREACT Active Seat for the RAM ProMaster">Project details</a>
+
+          </div>
+        </div>
+      </article>
+      <article class="project" id="preact-pillow" aria-labelledby="title-preact-pillow">
+        <a class="thumb" data-page href="portfolio/projects/preact-pillow.html" tabindex="-1" aria-hidden="true"><span class="picture brad"><img loading="lazy" src="portfolio/media/pillow-brad.webp" width="1100" height="733" alt="Brad Kerr holding PREACT Pillow"></span></a>
+        <div>
+          <div class="split">
+            <h4 id="title-preact-pillow"><a data-page href="portfolio/projects/preact-pillow.html">PREACT Pillow</a></h4>
+            <span class="dates"><time>2025</time>–<time>2026</time></span>
+          </div>
+          <p>PREACT Pillow is a portable lumbar cushion that uses gentle vibrations to signal upcoming turns and braking. I led its development and commercialization, from the first prototype through the Kickstarter launch.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/preact-pillow.html" aria-label="Project details for PREACT Pillow">Project details</a>
+            <a target="_blank" rel="noopener" href="https://www.msync.ai/preact-pillow">Product overview</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="preact-air" aria-labelledby="title-preact-air">
+        <a class="thumb" data-page href="portfolio/projects/preact-air.html" tabindex="-1" aria-hidden="true"><span class="picture air"><span class="phones"><img loading="lazy" src="portfolio/media/preact-air.jpg" width="515" height="1120" alt="PREACT Air forecast"><img loading="lazy" src="portfolio/media/preact-air-route.jpg" width="515" height="1120" alt="PREACT Air route preview"></span></span></a>
+        <div>
+          <div class="split">
+            <h4 id="title-preact-air"><a data-page href="portfolio/projects/preact-air.html">PREACT Air</a></h4>
+            <span class="dates"><time>2026</time></span>
+          </div>
+          <p>PREACT Air is a mobile app that signals upcoming turns through headphones and forecasts ride smoothness. I developed the iOS app and led the product launch across iOS and Android.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/preact-air.html" aria-label="Project details for PREACT Air">Project details</a>
+            <a target="_blank" rel="noopener" href="https://www.msync.ai/preact-air">Product overview</a>
+          <a target="_blank" rel="noopener" href="https://apps.apple.com/us/app/preact-air/id6841677677">App Store</a>
+          </div>
+        </div>
+      </article>
+    </section>
+    </section>
+    <section id="research" class="group" aria-labelledby="research-title">
+      <h2 id="research-title">Academic research</h2>
+    <section class="institution" id="graduate" aria-labelledby="graduate-title">
+      <div class="split">
+        <h3 id="graduate-title">University of Michigan</h3>
+        <span class="dates"><time datetime="2022-08">August 2022</time> – <time datetime="2024-12">December 2024</time></span>
+      </div>
+      <p class="meta">M.S.E. in Mechanical Engineering, 2024<span class="location">Ann Arbor, MI</span></p>
+      <p class="overview">At UMich, my research focused on motion sickness. <span id="graduate-overview"><span class="overview-context">I modeled symptom severity from neck muscle activity and tested an active seat at Mcity. </span>In soft robotics, I co-designed a fish-inspired suction cup for divers.</span></p>
+      <article class="project" id="mcity" aria-labelledby="title-mcity">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/mcity.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/mcity-track-cover.webp" src="portfolio/media/mcity-track-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for PREACT Active Seat at Mcity" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-mcity" data-short="Active Seat · Mcity"><a data-page href="portfolio/projects/mcity.html">PREACT Active Seat at Mcity</a></h4>
+            <span class="dates"><time>2024</time>–<time>2025</time></span>
+          </div>
+          <p>In collaboration with Toyota, our Michigan team developed a Sienna passenger seat that tilts into turns and reclines before braking. We tested it with volunteers at Mcity in 2024 and 2025. I designed the actuator mounts and wrote the seat controller.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/mcity.html" aria-label="Project details for PREACT Active Seat at Mcity">Project details</a>
+
+          </div>
+        </div>
+      </article>
+      <article class="project" id="motion-sickness" aria-labelledby="title-motion-sickness">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/motion-sickness.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/motion-sickness-cover.webp" src="portfolio/media/motion-sickness-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Motion sickness study and modeling" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-motion-sickness"><a data-page href="portfolio/projects/motion-sickness.html">Motion sickness study and modeling</a></h4>
+            <span class="dates"><time>2023</time>–<time>2024</time></span>
+          </div>
+          <p>Michigan’s early PREACT studies paired passenger ratings with recordings of head motion, muscle activity, and other physiological signals. Our team used those data to investigate real-time estimates of motion sickness. I focused on what neck muscle activity could tell us about discomfort.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/motion-sickness.html" aria-label="Project details for Motion sickness study and modeling">Project details</a>
+            <a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.apergo.2026.104739">Applied Ergonomics paper</a>
+          <a target="_blank" rel="noopener" href="https://doi.org/10.4271/2025-01-8104">SAE paper</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="suction-cup" aria-labelledby="title-suction-cup">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/suction-cup.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/grip-guardian-cover.webp" src="portfolio/media/grip-guardian-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Fish-inspired suction cup" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-suction-cup"><a data-page href="portfolio/projects/suction-cup.html">Fish-inspired suction cup</a></h4>
+            <span class="dates"><time>2024</time></span>
+          </div>
+          <p>Grip Guardian is a lamprey-inspired suction cup designed to help divers stay in place while working with both hands. We tested a knee-mounted prototype underwater and showed how a second chamber can release the cup on command. I led the ROB 560 project, which grew into an IEEE RoboSoft paper.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/suction-cup.html" aria-label="Project details for Fish-inspired suction cup">Project details</a>
+            <a data-page href="portfolio/projects/suction-cup.html#grip-guardian">Course film</a>
+            <a target="_blank" rel="noopener" href="https://doi.org/10.1109/RoboSoft63089.2025.11020908">RoboSoft paper</a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="institution" id="undergraduate" aria-labelledby="undergraduate-title">
+      <div class="split">
+        <h3 id="undergraduate-title">SUSTech</h3>
+        <span class="dates"><time datetime="2018-08">August 2018</time> – <time datetime="2022-06">June 2022</time></span>
+      </div>
+      <p class="meta">B.Eng. in Robotics Engineering · Southern University of Science and Technology<span class="location">Shenzhen, China</span></p>
+      <p class="overview">At SUSTech, my research focused on mobile robot control. <span id="undergraduate-overview"><span class="overview-context">I studied how to keep wheel-legged robots stable on uneven terrain. </span>I also worked on a wearable centaur robot and a 3D-printed chassis.</span></p>
+      <article class="project" id="roma-bmr" aria-labelledby="title-roma-bmr">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/roma-bmr.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/roma-bmr-cover.webp" src="portfolio/media/roma-bmr-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Wheel-legged rover (ROMA BMR)" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-roma-bmr" data-short="ROMA BMR rover"><a data-page href="portfolio/projects/roma-bmr.html">Wheel-legged rover (ROMA BMR)</a></h4>
+            <span class="dates"><time>2021</time>–<time>2022</time></span>
+          </div>
+          <p>ROMA’s Big Mars Rover adjusts each wheel’s suspension to keep its body stable over rocks and slopes. On uneven ground in Webots, a controller that accounted for tipping risk and ground clearance outperformed simple tilt correction. I compared four strategies for my undergraduate thesis.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/roma-bmr.html" aria-label="Project details for Wheel-legged rover (ROMA BMR)">Project details</a>
+            <a target="_blank" rel="noopener" href="https://doi.org/10.1109/ICMRE56789.2023.10106596">ICMRE paper</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="roma-asoc" aria-labelledby="title-roma-asoc">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/roma-asoc.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/roma-asoc-cover.webp" src="portfolio/media/roma-asoc-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Omnidirectional robot (ROMA ASOC)" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-roma-asoc" data-short="ROMA ASOC robot"><a data-page href="portfolio/projects/roma-asoc.html">Omnidirectional robot (ROMA ASOC)</a></h4>
+            <span class="dates"><time>2020</time>–<time>2022</time></span>
+          </div>
+          <p>ROMA ASOC can move sideways or turn in place on conventional tires. Its active suspension kept the body steadier as one side climbed steps up to 14 cm high. I helped design the robot, programmed its suspension actuators, and took part in testing.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/roma-asoc.html" aria-label="Project details for Omnidirectional robot (ROMA ASOC)">Project details</a>
+            <a target="_blank" rel="noopener" href="https://doi.org/10.1109/CASE49997.2022.9926462">IEEE CASE paper</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="centaur" aria-labelledby="title-centaur">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/centaur.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/centaur-cover.webp" src="portfolio/media/centaur-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Wearable centaur robot" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-centaur"><a data-page href="portfolio/projects/centaur.html">Wearable centaur robot</a></h4>
+            <span class="dates"><time>2021</time></span>
+          </div>
+          <p>SUSTech’s Centaur adds two robotic legs behind a person to share the weight of a backpack. The team later demonstrated assisted walking on stairs and slopes. My 2021 work focused on the leg mechanism and detecting when a foot touches the ground.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/centaur.html" aria-label="Project details for Wearable centaur robot">Project details</a>
+
+          </div>
+        </div>
+      </article>
+      <article class="project" id="rc-chassis" aria-labelledby="title-rc-chassis">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/rc-chassis.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/rc-chassis-cover.webp" src="portfolio/media/rc-chassis-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for 3D-printed chassis" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-rc-chassis"><a data-page href="portfolio/projects/rc-chassis.html">3D-printed chassis</a></h4>
+            <span class="dates"><time>2020</time>–<time>2021</time></span>
+          </div>
+          <p>A small radio-controlled car usually needs separate brackets for its battery, steering servo, and gears. Our prototype combined those mounts in one 3D-printed chassis to simplify assembly. I co-designed the frame and suspension.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/rc-chassis.html" aria-label="Project details for 3D-printed chassis">Project details</a>
+            <a target="_blank" rel="noopener" href="https://patents.google.com/patent/CN216456888U/zh">Utility model</a>
+          </div>
+        </div>
+      </article>
+    </section>
+    </section>
+    <section id="courses" class="group" aria-labelledby="courses-title">
+      <h2 id="courses-title">Course projects</h2>
+    <section class="institution" id="graduate-courses" aria-labelledby="graduate-courses-title">
+      <h3 id="graduate-courses-title">University of Michigan</h3>
+      <p class="overview">I earned my master’s in mechanical engineering at UMich. <span id="graduate-courses-overview"><span class="overview-context">I specialized in robotics and mechatronics. </span>My coursework paired modeling and control theory with hands-on projects in robotics and autonomous driving.</span></p>
+      <article class="project" id="armlab" aria-labelledby="title-armlab">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/armlab.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/armlab-cover.webp" src="portfolio/media/armlab-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for ROB 550 ArmLab · Sorting and stacking blocks" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-armlab" data-short="ROB 550 ArmLab"><a data-page href="portfolio/projects/armlab.html">ROB 550 ArmLab · Sorting and stacking blocks</a></h4>
+            <span class="dates"><time>2023</time></span>
+          </div>
+          <p>A five-axis arm used a depth camera to locate colored blocks. It completed both the sorting and six-block stacking challenges within the time limits. I developed the grasp selection, inverse kinematics, and motion sequences.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/armlab.html" aria-label="Project details for ROB 550 ArmLab · Sorting and stacking blocks">Project details</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="botlab" aria-labelledby="title-botlab">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/botlab.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/botlab-cover.webp" src="portfolio/media/botlab-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for ROB 550 BotLab · Mapping and navigation" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-botlab" data-short="ROB 550 BotLab"><a data-page href="portfolio/projects/botlab.html">ROB 550 BotLab · Mapping and navigation</a></h4>
+            <span class="dates"><time>2023</time></span>
+          </div>
+          <p>An autonomous mobile robot mapped an unfamiliar maze as it explored, then used its map to plan a route home. I worked on localization, exploration, and path planning, and helped build a lift for miniature pallets.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/botlab.html" aria-label="Project details for ROB 550 BotLab · Mapping and navigation">Project details</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="rob535" aria-labelledby="title-rob535">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/rob535.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/rob535-cover.webp" src="portfolio/media/rob535-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for ROB 535 · Trajectory tracking for self-driving cars" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-rob535" data-short="ROB 535 · Self-driving cars"><a data-page href="portfolio/projects/rob535.html">ROB 535 · Trajectory tracking for self-driving cars</a></h4>
+            <span class="dates"><time>2023</time></span>
+          </div>
+          <p>A simulated car first followed a course within its boundaries, then navigated around obstacles on the same track. I developed the steering controller for the unobstructed run. My teammates used that run as the reference for obstacle avoidance.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/rob535.html" aria-label="Project details for ROB 535 · Trajectory tracking for self-driving cars">Project details</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="me542" aria-labelledby="title-me542">
+        <a class="thumb" data-page href="portfolio/projects/me542.html" tabindex="-1" aria-hidden="true"><span class="picture fit"><img loading="lazy" src="portfolio/media/me542-track.webp" width="1351" height="1067" alt="Annotated map of Circuit of the Americas"></span></a>
+        <div>
+          <div class="split">
+            <h4 id="title-me542" data-short="ME 542 · Vehicle dynamics"><a data-page href="portfolio/projects/me542.html">ME 542 · Vehicle dynamics and automation</a></h4>
+            <span class="dates"><time>2024</time></span>
+          </div>
+          <p>Our simulated race car completed a lap of Circuit of the Americas in 268.2 seconds within the model’s steering and tire-force limits. I led the team that developed the MATLAB controller for acceleration, braking, and steering.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/me542.html" aria-label="Project details for ME 542 · Vehicle dynamics and automation">Project details</a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="institution" id="undergraduate-courses" aria-labelledby="undergraduate-courses-title">
+      <h3 id="undergraduate-courses-title">SUSTech</h3>
+      <p class="overview">I earned my bachelor’s in robotics engineering at SUSTech. <span id="undergraduate-courses-overview"><span class="overview-context">I built a foundation in mechanics, electronics, and programming. </span>My projects combined robot design, embedded systems, and control algorithms.</span></p>
+      <article class="project" id="quadruped" aria-labelledby="title-quadruped">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/quadruped.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/quadruped-cover.webp" src="portfolio/media/quadruped-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Wheel-legged quadruped" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-quadruped"><a data-page href="portfolio/projects/quadruped.html">Wheel-legged quadruped</a></h4>
+            <span class="dates"><time>2022</time></span>
+          </div>
+          <p>A wheel-legged quadruped can roll across level ground and lift its wheels over obstacles. In our Webots trials, using all four legs to step and roll helped the robot cross rough terrain. I helped build the model and compare gaits.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/quadruped.html" aria-label="Project details for Wheel-legged quadruped">Project details</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="ros-mobile" aria-labelledby="title-ros-mobile">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/ros-mobile.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/ros-mobile-cover.webp" src="portfolio/media/ros-mobile-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Mobile manipulation with ROS" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-ros-mobile"><a data-page href="portfolio/projects/ros-mobile.html">Mobile manipulation with ROS</a></h4>
+            <span class="dates"><time>2021</time></span>
+          </div>
+          <p>Our simulated mobile manipulator mapped a room, navigated around obstacles, and moved its gripper to selected poses. I led the design and simulation of the wheeled base and arm using ROS and Gazebo.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/ros-mobile.html" aria-label="Project details for Mobile manipulation with ROS">Project details</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="line-following" aria-labelledby="title-line-following">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/line-following.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/line-following-cover.webp" src="portfolio/media/line-following-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Line following and obstacle avoidance" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-line-following"><a data-page href="portfolio/projects/line-following.html">Line following and obstacle avoidance</a></h4>
+            <span class="dates"><time>2021</time>–<time>2022</time></span>
+          </div>
+          <p>An STM32-controlled car followed a line through intersections, steered between walls, and stopped at a red marker. Our team completed all three challenges by combining optical, ultrasonic, and color sensing.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/line-following.html" aria-label="Project details for Line following and obstacle avoidance">Project details</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="conveyor-arm" aria-labelledby="title-conveyor-arm">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/conveyor-arm.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/conveyor-arm-cover.webp" src="portfolio/media/conveyor-arm-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Robot arm modeling in CoppeliaSim" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-conveyor-arm"><a data-page href="portfolio/projects/conveyor-arm.html">Robot arm modeling in CoppeliaSim</a></h4>
+            <span class="dates"><time>2020</time>–<time>2021</time></span>
+          </div>
+          <p>A simulated robot arm picked blocks from a conveyor and arranged them into patterns and towers. I connected MATLAB to CoppeliaSim and planned the gripper’s path from each pickup to the next placement.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/conveyor-arm.html" aria-label="Project details for Robot arm modeling in CoppeliaSim">Project details</a>
+          </div>
+        </div>
+      </article>
+      <article class="project" id="parallel-picker" aria-labelledby="title-parallel-picker">
+        <div class="video-cover">
+          <a class="thumb" data-page href="portfolio/projects/parallel-picker.html" tabindex="-1" aria-hidden="true">
+            <video class="preview" width="640" height="360" muted loop playsinline preload="none" poster="portfolio/media/parallel-picker-cover.webp" src="portfolio/media/parallel-picker-cover.mp4"></video>
+          </a>
+          <button class="motion-toggle stopped" type="button" aria-label="Play preview for Parallel robot for conveyor picking" hidden></button>
+        </div>
+        <div>
+          <div class="split">
+            <h4 id="title-parallel-picker"><a data-page href="portfolio/projects/parallel-picker.html">Parallel robot for conveyor picking</a></h4>
+            <span class="dates"><time>2020</time></span>
+          </div>
+          <p>Our team built a parallel robot to remove items from a moving conveyor for waste sorting. Linked arms carried a suction gripper from the belt to a collection point. I led the mechanical design and actuation work.</p>
+          <div class="project-links">
+            <a class="details" data-page href="portfolio/projects/parallel-picker.html" aria-label="Project details for Parallel robot for conveyor picking">Project details</a>
+          </div>
+        </div>
+      </article>
+    </section>
+    </section>
+    <section id="timeline" class="group timeline" aria-labelledby="timeline-title">
+      <div class="split">
+        <h2 id="timeline-title">Project timeline</h2>
+        <button class="show-all" type="button" aria-controls="timeline-projects">Show all</button>
+      </div>
+      <div class="year-track" role="group" aria-label="Projects by year"></div>
+      <p class="timeline-status" role="status"></p>
+      <ul id="timeline-projects" aria-label="Projects in reverse chronological order"></ul>
+    </section>
+    <section id="publications" class="group records" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <ol class="record-list">
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <h3><a class="paper" href="https://doi.org/10.1016/j.apergo.2026.104739" target="_blank" rel="noopener">Physiological data-driven models for motion sickness prediction</a></h3>
+            <p class="authors">D. Sousa Schulman, B. Kerr, S. Kolachalama, <strong>Siyuan Yin</strong>, J. Pienkney, M. Wachsman, N. Jalgaonkar, R. Gao, M. L. H. Jones, and S. Awtar</p>
+            <p class="venue">Applied Ergonomics, 134, 104739 <span class="project-ref"><a data-page href="portfolio/projects/motion-sickness.html" aria-label="View project. Motion sickness study and modeling">View project</a></span></p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <h3><a class="paper" href="https://doi.org/10.1109/RoboSoft63089.2025.11020908" target="_blank" rel="noopener">Release Chamber Enables Suction Cup to Delaminate and Harvest Fluid</a></h3>
+            <p class="authors">X. Bu, Y. Geng, <strong>Siyuan Yin</strong>, L. Luo, C. A. Aubin, and T. Y. Moore</p>
+            <p class="venue">IEEE International Conference on Soft Robotics (RoboSoft) <span class="project-ref"><a data-page href="portfolio/projects/suction-cup.html" aria-label="View project. Fish-inspired suction cup">View project</a></span></p>
+            <p class="distinction"><a href="https://www.ieee-ras.org/soft-robotics/activities/" target="_blank" rel="noopener">Excellence in Manufacturing Reproducibility Award</a></p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <h3><a class="paper" href="https://doi.org/10.4271/2025-01-8104" target="_blank" rel="noopener">A Deep Learning Framework for Time Series Prediction of Passenger Motion Sickness Based on Vehicle Dynamics Data</a></h3>
+            <p class="authors">S. Kolachalama, D. Sousa Schulman, B. Kerr, <strong>Siyuan Yin</strong>, M. B. Wachsman, J. E. Shapiro Pienkny, N. M. Jalgaonkar, and S. Awtar</p>
+            <p class="venue">SAE WCX World Congress Experience, Technical Paper 2025-01-8104 <span class="project-ref"><a data-page href="portfolio/projects/motion-sickness.html" aria-label="View project. Motion sickness study and modeling">View project</a></span></p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2023">2023</time>
+          <div>
+            <h3><a class="paper" href="https://doi.org/10.1109/ICMRE56789.2023.10106596" target="_blank" rel="noopener">Attitude Control of an All-Wheel-Drive Rover with Integrated Active Suspension System</a></h3>
+            <p class="authors"><strong>Siyuan Yin</strong>, W. Wang, L. Hu, Z. Zhu, and Z. Jia</p>
+            <p class="venue">International Conference on Mechatronics and Robotics Engineering (ICMRE) <span class="project-ref"><a data-page href="portfolio/projects/roma-bmr.html" aria-label="View project. Wheel-legged rover">View project</a></span></p>
+            <p class="distinction">Co-first author with Wenhui Wang</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <h3><a class="paper" href="https://doi.org/10.1109/CASE49997.2022.9926462" target="_blank" rel="noopener">Design, Control and Experiments of An Agile Omnidirectional Mobile Robot with Active Suspension</a></h3>
+            <p class="authors">S. Jiang, Z. Li, S. Lin, W. Shi, Z. Zhu, H. Che, <strong>Siyuan Yin</strong>, C. Zhang, and Z. Jia</p>
+            <p class="venue">IEEE International Conference on Automation Science and Engineering (CASE) <span class="project-ref"><a data-page href="portfolio/projects/roma-asoc.html" aria-label="View project. Omnidirectional robot">View project</a></span></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+    <section id="patents" class="group records" aria-labelledby="patents-title">
+      <h2 id="patents-title">Patents and applications</h2>
+      <h3 class="record-heading">Granted patents in China</h3>
+      <p class="grant-credit">I’m a co-inventor on three patents granted to SUSTech for two designs.</p>
+      <ul class="record-list grants">
+        <li>
+          <div class="grant-title"><h4>Omnidirectional off-road robot</h4><span class="project-ref"><a data-page href="portfolio/projects/roma-asoc.html" aria-label="View project. Omnidirectional robot">View project</a></span></div>
+          <p><time datetime="2025-02-18">2025</time> Invention patent <a href="https://patents.google.com/patent/CN113696997B/zh" target="_blank" rel="noopener">CN113696997B</a></p>
+          <p><time datetime="2022-04-12">2022</time> Utility model <a href="https://patents.google.com/patent/CN216269613U/zh" target="_blank" rel="noopener">CN216269613U</a></p>
+        </li>
+        <li>
+          <div class="grant-title"><h4>Chassis, suspension system and remote control car</h4><span class="project-ref"><a data-page href="portfolio/projects/rc-chassis.html" aria-label="View project. 3D-printed chassis">View project</a></span></div>
+          <p><time datetime="2022-05-10">2022</time> Utility model <a href="https://patents.google.com/patent/CN216456888U/zh" target="_blank" rel="noopener">CN216456888U</a></p>
+        </li>
+      </ul>
+      <h3 class="record-heading">U.S. patent applications</h3>
+      <ul class="record-list">
+        <li>
+          <time datetime="2026-10">2026</time>
+          <div>
+            <h4>Preemptive motion cues and passenger support systems</h4>
+            <p>Co-inventor on five utility patent applications filed in October 2026.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-03">2026</time>
+          <div>
+            <h4>Preemptively controlled active seat mechanism</h4>
+            <p>Co-inventor on one patent application filed in March 2026 through the Toyota collaboration.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <footer class="bottom split"><span>© Lynx Yin</span><a class="return" href="#top">Back to top <svg aria-hidden="true" width="15" height="15" viewbox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 15V2m-6 6 6-6 6 6"></path></svg></a></footer>
   </main>
+</div>
 </body>
 </html>
