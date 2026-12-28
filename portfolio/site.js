@@ -78,6 +78,42 @@
       fit();
       new ResizeObserver(fit).observe(intro);
     }
+    // Keep all projects in the document so the timeline can still list every year.
+    for (const section of document.querySelectorAll('.institution')) {
+      const visibleCount = section.closest('#courses') ? 1 : 2;
+      const extra = [...section.querySelectorAll(':scope > .project')].slice(visibleCount);
+      if (!extra.length) continue;
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'projects-toggle';
+      toggle.setAttribute('aria-controls', extra.map(card => card.id).join(' '));
+      toggle.setAttribute('aria-describedby', section.getAttribute('aria-labelledby')
+        + ' ' + section.closest('.group').getAttribute('aria-labelledby'));
+      extra[0].before(toggle);
+
+      function showProjects(open) {
+        for (const card of extra) card.hidden = !open;
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.textContent = open ? 'View less' : 'View more (' + extra.length + ')';
+      }
+      toggle.addEventListener('click', () => {
+        const open = extra[0].hidden;
+        showProjects(open);
+        const expanded = {...history.state?.expandedProjects, [section.id]:open};
+        history.replaceState({...history.state, expandedProjects:expanded}, '');
+      });
+
+      // A project page links back to its own row, which may be below the fold.
+      function revealTarget() {
+        const target = document.getElementById(location.hash.slice(1));
+        if (!target || !extra.some(card => card.contains(target))) return;
+        showProjects(true);
+        target.scrollIntoView();
+      }
+      showProjects(history.state?.expandedProjects?.[section.id] === true);
+      revealTarget();
+      window.addEventListener('hashchange', revealTarget);
+    }
     const motionToggle = document.querySelector('.seat-cover .motion-toggle');
     if (motionToggle) {
       const still = document.querySelector('.picture.seat source[media]');
@@ -137,8 +173,8 @@
       covers.set(preview, inView => { visible = inView; syncPreview(); });
       observer.observe(preview);
     }
-    // A file preview has no HTTP referrer. Use the local film there and
-    // load the YouTube embed only when the viewer starts the hosted film.
+    // File previews have no HTTP referrer. Keep the YouTube link when
+    // there is no local copy, and embed on demand when served over HTTP.
     for (const film of document.querySelectorAll('.film-link')) {
       if (onDisk && !film.dataset.file) continue;
       film.setAttribute('aria-label', 'Play ' + film.dataset.title);

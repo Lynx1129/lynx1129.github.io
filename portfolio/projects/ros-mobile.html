@@ -20,6 +20,7 @@
   <article>
     <h1>Mobile manipulation with ROS</h1>
     <p class="context">Lynx Yin · SUSTech · <span class="dates"><time>2021</time></span></p>
+    <p class="project-credit">ME 332 · Robot Operating System</p>
     <p class="lead">A mobile manipulator has to position its base before its arm can reach a target. Our team built a virtual test environment in Gazebo and used ROS to test both parts of the task. The base could replan around an obstacle, and the arm could follow a specified gripper path.</p>
     <figure>
       <video class="demo" controls playsinline preload="none" poster="../media/ros-mobile-cover.webp" src="../media/ros-mobile-cover.mp4" aria-label="A handheld controller directing the simulated arm."></video>
@@ -39,7 +40,6 @@
       <h2>Navigation and arm motion</h2>
       <p>We compared maps built from laser scans and depth-camera measurements. When an obstacle blocked a route, the base stopped and planned a way around it. For the arm, we used MoveIt to compare commanding individual joint angles with specifying the path of the gripper.</p>
     </section>
-    <footer class="context">ME 332 · Robot Operating System · SUSTech</footer>
   </article>
   <nav class="turn" aria-label="Browse projects">
     <a data-page href="quadruped.html" class="previous"><span>Previous</span>Wheel-legged quadruped</a>

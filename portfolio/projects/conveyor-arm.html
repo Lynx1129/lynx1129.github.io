@@ -20,6 +20,7 @@
   <article>
     <h1>Robot arm modeling in CoppeliaSim</h1>
     <p class="context">Lynx Yin · SUSTech · <span class="dates"><time>2020</time>–<time>2021</time></span></p>
+    <p class="project-credit">ME 331 · Robot Modeling and Control</p>
     <p class="lead">Our team built a simulated assembly station where a seven-axis KUKA arm picked up blocks arriving on a conveyor. By changing the sequence of target positions, the same system could lay out a pattern or build a tower one block at a time.</p>
     <figure>
       <video class="demo" controls playsinline preload="none" poster="../media/conveyor-arm-cover.webp" src="../media/conveyor-arm-full.mp4" aria-label="The simulated arm building a tower beside the conveyor."></video>
@@ -39,7 +40,6 @@
       <h2>Planning the gripper path</h2>
       <p>I planned the pickup, transfer, and placement trajectories. As a tower grew, the gripper needed more clearance before it could move sideways. We compared ways of interpolating between poses and used fifth-degree polynomials to keep the acceleration smooth at the ends of each move.</p>
     </section>
-    <footer class="context">Robot Modeling and Control · SUSTech</footer>
   </article>
   <nav class="turn" aria-label="Browse projects">
     <a data-page href="line-following.html" class="previous"><span>Previous</span>Line following and obstacle avoidance</a>
